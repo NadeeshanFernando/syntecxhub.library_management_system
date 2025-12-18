@@ -1,6 +1,6 @@
-package com.syntecxhub.library_management_system.repository;
+package com.anton.library_management_system.repository;
 
-import com.syntecxhub.library_management_system.domain.Book;
+import com.anton.library_management_system.domain.Book;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.stereotype.Repository;

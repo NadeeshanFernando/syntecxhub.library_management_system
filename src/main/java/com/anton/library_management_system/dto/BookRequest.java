@@ -1,4 +1,4 @@
-package com.syntecxhub.library_management_system.dto;
+package com.anton.library_management_system.dto;
 
 public class BookRequest {
 

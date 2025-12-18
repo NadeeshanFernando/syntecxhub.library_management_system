@@ -1,4 +1,4 @@
-package com.syntecxhub.library_management_system;
+package com.anton.library_management_system;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

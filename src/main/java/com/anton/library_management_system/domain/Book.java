@@ -1,4 +1,4 @@
-package com.syntecxhub.library_management_system.domain;
+package com.anton.library_management_system.domain;
 
 import java.util.Objects;
 import java.util.UUID;

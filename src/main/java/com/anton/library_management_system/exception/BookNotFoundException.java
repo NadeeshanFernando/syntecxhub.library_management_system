@@ -1,4 +1,4 @@
-package com.syntecxhub.library_management_system.exception;
+package com.anton.library_management_system.exception;
 
 public class BookNotFoundException extends RuntimeException {
     public BookNotFoundException(String message) {

@@ -1,6 +1,6 @@
-package com.syntecxhub.library_management_system.repository;
+package com.anton.library_management_system.repository;
 
-import com.syntecxhub.library_management_system.domain.Book;
+import com.anton.library_management_system.domain.Book;
 
 import java.util.List;
 import java.util.Optional;

@@ -1,5 +1,5 @@
-package com.syntecxhub.library_management_system.config;
-1
+package com.anton.library_management_system.config;
+
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
 import org.springframework.context.annotation.Bean;

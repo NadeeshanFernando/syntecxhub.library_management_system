@@ -1,11 +1,11 @@
-package com.syntecxhub.library_management_system.service;
+package com.anton.library_management_system.service;
 
-import com.syntecxhub.library_management_system.domain.Book;
-import com.syntecxhub.library_management_system.dto.BookRequest;
-import com.syntecxhub.library_management_system.exception.BookNotFoundException;
-import com.syntecxhub.library_management_system.exception.DuplicateIsbnException;
-import com.syntecxhub.library_management_system.exception.ValidationException;
-import com.syntecxhub.library_management_system.repository.BookRepository;
+import com.anton.library_management_system.domain.Book;
+import com.anton.library_management_system.dto.BookRequest;
+import com.anton.library_management_system.exception.BookNotFoundException;
+import com.anton.library_management_system.exception.DuplicateIsbnException;
+import com.anton.library_management_system.exception.ValidationException;
+import com.anton.library_management_system.repository.BookRepository;
 import org.springframework.stereotype.Service;
 
 import java.time.Year;
